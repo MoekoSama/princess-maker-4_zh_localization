@@ -1,0 +1,19 @@
+{
+  "iso": "E:\\Gemini\\pm4-font-fix\\v125-final\\PM4_SC_v125_FINAL.iso",
+  "sha256": "aea588c38a0f01d0367c3ea04aca0cd2ed292473805d84d93ee538b1878f95c6",
+  "size": 806748160,
+  "eboot_size": 1324880,
+  "pgf_size": 325960,
+  "pic0_size": 10025,
+  "text_slots": 47789,
+  "g2m_strings": 10,
+  "item_nam_lines": 90,
+  "item_msg_lines": 90,
+  "name_grid_chars": 163,
+  "unique_chars": 2484,
+  "spare_jis_used": 767,
+  "spds_packed": 60,
+  "op_sfd_sha256": "709c491375393e7418b40bf7b2e6b5b4bec8b01232408888e48c0b527a57de3a",
+  "ad_sfd_sha256": "60cb05aa8bf52a8a0a6dd1a0c5aac2af154f2fb9d20708c9797eb4c510b987a9",
+  "ed_sfd_sha256": "efa0f5896f76530cafef49bfcac0ee747ace76e334781e2acc70e8c73f95803e"
+}

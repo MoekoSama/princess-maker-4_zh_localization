@@ -1,0 +1,1469 @@
+[
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 1,
+    "col": 1,
+    "eboot_vaddr": "0x1004A8",
+    "jp": "あ",
+    "zh": "王"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 1,
+    "col": 2,
+    "eboot_vaddr": "0x1004AA",
+    "jp": "か",
+    "zh": "李"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 1,
+    "col": 3,
+    "eboot_vaddr": "0x1004AC",
+    "jp": "さ",
+    "zh": "张"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 1,
+    "col": 4,
+    "eboot_vaddr": "0x1004AE",
+    "jp": "た",
+    "zh": "刘"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 1,
+    "col": 5,
+    "eboot_vaddr": "0x1004B0",
+    "jp": "な",
+    "zh": "陈"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 1,
+    "col": 6,
+    "eboot_vaddr": "0x1004B2",
+    "jp": "は",
+    "zh": "杨"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 1,
+    "col": 7,
+    "eboot_vaddr": "0x1004B4",
+    "jp": "ま",
+    "zh": "容"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 1,
+    "col": 8,
+    "eboot_vaddr": "0x1004B6",
+    "jp": "や",
+    "zh": "欧"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 1,
+    "col": 9,
+    "eboot_vaddr": "0x1004B8",
+    "jp": "ら",
+    "zh": "亚"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 1,
+    "col": 10,
+    "eboot_vaddr": "0x1004BA",
+    "jp": "わ",
+    "zh": "安"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 1,
+    "col": 11,
+    "eboot_vaddr": "0x1004BC",
+    "jp": "が",
+    "zh": "洛"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 1,
+    "col": 12,
+    "eboot_vaddr": "0x1004BE",
+    "jp": "ざ",
+    "zh": "卡"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 1,
+    "col": 13,
+    "eboot_vaddr": "0x1004C0",
+    "jp": "だ",
+    "zh": "诺"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 1,
+    "col": 14,
+    "eboot_vaddr": "0x1004C2",
+    "jp": "ば",
+    "zh": "斯"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 1,
+    "col": 15,
+    "eboot_vaddr": "0x1004C4",
+    "jp": "ぱ",
+    "zh": "特"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 2,
+    "col": 1,
+    "eboot_vaddr": "0x1004C8",
+    "jp": "い",
+    "zh": "赵"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 2,
+    "col": 2,
+    "eboot_vaddr": "0x1004CA",
+    "jp": "き",
+    "zh": "黄"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 2,
+    "col": 3,
+    "eboot_vaddr": "0x1004CC",
+    "jp": "し",
+    "zh": "周"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 2,
+    "col": 4,
+    "eboot_vaddr": "0x1004CE",
+    "jp": "ち",
+    "zh": "吴"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 2,
+    "col": 5,
+    "eboot_vaddr": "0x1004D0",
+    "jp": "に",
+    "zh": "徐"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 2,
+    "col": 6,
+    "eboot_vaddr": "0x1004D2",
+    "jp": "ひ",
+    "zh": "孙"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 2,
+    "col": 7,
+    "eboot_vaddr": "0x1004D4",
+    "jp": "み",
+    "zh": "尔"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 2,
+    "col": 8,
+    "eboot_vaddr": "0x1004D6",
+    "jp": "ゆ",
+    "zh": "德"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 2,
+    "col": 9,
+    "eboot_vaddr": "0x1004D8",
+    "jp": "り",
+    "zh": "兰"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 2,
+    "col": 10,
+    "eboot_vaddr": "0x1004DA",
+    "jp": "を",
+    "zh": "莱"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 2,
+    "col": 11,
+    "eboot_vaddr": "0x1004DC",
+    "jp": "ぎ",
+    "zh": "维"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 2,
+    "col": 12,
+    "eboot_vaddr": "0x1004DE",
+    "jp": "じ",
+    "zh": "恩"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 2,
+    "col": 13,
+    "eboot_vaddr": "0x1004E0",
+    "jp": "ぢ",
+    "zh": "塞"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 2,
+    "col": 14,
+    "eboot_vaddr": "0x1004E2",
+    "jp": "び",
+    "zh": "迪"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 2,
+    "col": 15,
+    "eboot_vaddr": "0x1004E4",
+    "jp": "ぴ",
+    "zh": "利"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 3,
+    "col": 1,
+    "eboot_vaddr": "0x1004E8",
+    "jp": "う",
+    "zh": "林"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 3,
+    "col": 2,
+    "eboot_vaddr": "0x1004EA",
+    "jp": "く",
+    "zh": "何"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 3,
+    "col": 3,
+    "eboot_vaddr": "0x1004EC",
+    "jp": "す",
+    "zh": "郭"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 3,
+    "col": 4,
+    "eboot_vaddr": "0x1004EE",
+    "jp": "つ",
+    "zh": "罗"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 3,
+    "col": 5,
+    "eboot_vaddr": "0x1004F0",
+    "jp": "ぬ",
+    "zh": "宋"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 3,
+    "col": 6,
+    "eboot_vaddr": "0x1004F2",
+    "jp": "ふ",
+    "zh": "唐"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 3,
+    "col": 7,
+    "eboot_vaddr": "0x1004F4",
+    "jp": "む",
+    "zh": "克"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 3,
+    "col": 8,
+    "eboot_vaddr": "0x1004F6",
+    "jp": "よ",
+    "zh": "雷"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 3,
+    "col": 9,
+    "eboot_vaddr": "0x1004F8",
+    "jp": "る",
+    "zh": "曼"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 3,
+    "col": 10,
+    "eboot_vaddr": "0x1004FA",
+    "jp": "ん",
+    "zh": "森"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 3,
+    "col": 11,
+    "eboot_vaddr": "0x1004FC",
+    "jp": "ぐ",
+    "zh": "拉"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 3,
+    "col": 12,
+    "eboot_vaddr": "0x1004FE",
+    "jp": "ず",
+    "zh": "巴"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 3,
+    "col": 13,
+    "eboot_vaddr": "0x100500",
+    "jp": "づ",
+    "zh": "瓦"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 3,
+    "col": 14,
+    "eboot_vaddr": "0x100502",
+    "jp": "ぶ",
+    "zh": "格"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 3,
+    "col": 15,
+    "eboot_vaddr": "0x100504",
+    "jp": "ぷ",
+    "zh": "威"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 4,
+    "col": 1,
+    "eboot_vaddr": "0x100508",
+    "jp": "え",
+    "zh": "沈"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 4,
+    "col": 2,
+    "eboot_vaddr": "0x10050A",
+    "jp": "け",
+    "zh": "顾"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 4,
+    "col": 3,
+    "eboot_vaddr": "0x10050C",
+    "jp": "せ",
+    "zh": "陆"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 4,
+    "col": 4,
+    "eboot_vaddr": "0x10050E",
+    "jp": "て",
+    "zh": "苏"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 4,
+    "col": 5,
+    "eboot_vaddr": "0x100510",
+    "jp": "ね",
+    "zh": "叶"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 4,
+    "col": 6,
+    "eboot_vaddr": "0x100512",
+    "jp": "へ",
+    "zh": "萧"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 4,
+    "col": 7,
+    "eboot_vaddr": "0x100514",
+    "jp": "め",
+    "zh": "奥"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 4,
+    "col": 9,
+    "eboot_vaddr": "0x100518",
+    "jp": "れ",
+    "zh": "蒙"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 4,
+    "col": 11,
+    "eboot_vaddr": "0x10051C",
+    "jp": "げ",
+    "zh": "伯"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 4,
+    "col": 12,
+    "eboot_vaddr": "0x10051E",
+    "jp": "ぜ",
+    "zh": "伦"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 4,
+    "col": 13,
+    "eboot_vaddr": "0x100520",
+    "jp": "で",
+    "zh": "弗"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 4,
+    "col": 14,
+    "eboot_vaddr": "0x100522",
+    "jp": "べ",
+    "zh": "沃"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 4,
+    "col": 15,
+    "eboot_vaddr": "0x100524",
+    "jp": "ぺ",
+    "zh": "休"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 5,
+    "col": 1,
+    "eboot_vaddr": "0x100528",
+    "jp": "お",
+    "zh": "白"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 5,
+    "col": 2,
+    "eboot_vaddr": "0x10052A",
+    "jp": "こ",
+    "zh": "秦"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 5,
+    "col": 3,
+    "eboot_vaddr": "0x10052C",
+    "jp": "そ",
+    "zh": "江"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 5,
+    "col": 4,
+    "eboot_vaddr": "0x10052E",
+    "jp": "と",
+    "zh": "程"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 5,
+    "col": 5,
+    "eboot_vaddr": "0x100530",
+    "jp": "の",
+    "zh": "谢"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 5,
+    "col": 6,
+    "eboot_vaddr": "0x100532",
+    "jp": "ほ",
+    "zh": "慕"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 5,
+    "col": 7,
+    "eboot_vaddr": "0x100534",
+    "jp": "も",
+    "zh": "布"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 5,
+    "col": 9,
+    "eboot_vaddr": "0x100538",
+    "jp": "ろ",
+    "zh": "梅"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 5,
+    "col": 11,
+    "eboot_vaddr": "0x10053C",
+    "jp": "ご",
+    "zh": "冯"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 5,
+    "col": 12,
+    "eboot_vaddr": "0x10053E",
+    "jp": "ぞ",
+    "zh": "范"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 5,
+    "col": 13,
+    "eboot_vaddr": "0x100540",
+    "jp": "ど",
+    "zh": "霍"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 5,
+    "col": 14,
+    "eboot_vaddr": "0x100542",
+    "jp": "ぼ",
+    "zh": "赫"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 5,
+    "col": 15,
+    "eboot_vaddr": "0x100544",
+    "jp": "ぽ",
+    "zh": "莫"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 6,
+    "col": 1,
+    "eboot_vaddr": "0x100548",
+    "jp": "ぁ",
+    "zh": "风"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 6,
+    "col": 2,
+    "eboot_vaddr": "0x10054A",
+    "jp": "ぃ",
+    "zh": "云"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 6,
+    "col": 3,
+    "eboot_vaddr": "0x10054C",
+    "jp": "ぅ",
+    "zh": "霜"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 6,
+    "col": 4,
+    "eboot_vaddr": "0x10054E",
+    "jp": "ぇ",
+    "zh": "金"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 6,
+    "col": 5,
+    "eboot_vaddr": "0x100550",
+    "jp": "ぉ",
+    "zh": "银"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 6,
+    "col": 6,
+    "eboot_vaddr": "0x100552",
+    "jp": "っ",
+    "zh": "苍"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 6,
+    "col": 7,
+    "eboot_vaddr": "0x100554",
+    "jp": "ゃ",
+    "zh": "岚"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 6,
+    "col": 8,
+    "eboot_vaddr": "0x100556",
+    "jp": "ゅ",
+    "zh": "渊"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 6,
+    "col": 9,
+    "eboot_vaddr": "0x100558",
+    "jp": "ょ",
+    "zh": "煌"
+  },
+  {
+    "page": 1,
+    "image": "ENTRY2A.png",
+    "row": 6,
+    "col": 11,
+    "eboot_vaddr": "0x10055C",
+    "jp": "ー",
+    "zh": "·"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 1,
+    "col": 1,
+    "eboot_vaddr": "0x100568",
+    "jp": "ア",
+    "zh": "帕"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 1,
+    "col": 2,
+    "eboot_vaddr": "0x10056A",
+    "jp": "カ",
+    "zh": "丽"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 1,
+    "col": 3,
+    "eboot_vaddr": "0x10056C",
+    "jp": "サ",
+    "zh": "夏"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 1,
+    "col": 4,
+    "eboot_vaddr": "0x10056E",
+    "jp": "タ",
+    "zh": "艾"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 1,
+    "col": 5,
+    "eboot_vaddr": "0x100570",
+    "jp": "ナ",
+    "zh": "莉"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 1,
+    "col": 6,
+    "eboot_vaddr": "0x100572",
+    "jp": "ハ",
+    "zh": "爱"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 1,
+    "col": 7,
+    "eboot_vaddr": "0x100574",
+    "jp": "マ",
+    "zh": "丝"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 1,
+    "col": 8,
+    "eboot_vaddr": "0x100576",
+    "jp": "ヤ",
+    "zh": "雪"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 1,
+    "col": 9,
+    "eboot_vaddr": "0x100578",
+    "jp": "ラ",
+    "zh": "樱"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 1,
+    "col": 10,
+    "eboot_vaddr": "0x10057A",
+    "jp": "ワ",
+    "zh": "月"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 1,
+    "col": 11,
+    "eboot_vaddr": "0x10057C",
+    "jp": "ガ",
+    "zh": "星"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 1,
+    "col": 12,
+    "eboot_vaddr": "0x10057E",
+    "jp": "ザ",
+    "zh": "梦"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 1,
+    "col": 13,
+    "eboot_vaddr": "0x100580",
+    "jp": "ダ",
+    "zh": "瑶"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 1,
+    "col": 14,
+    "eboot_vaddr": "0x100582",
+    "jp": "バ",
+    "zh": "晴"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 1,
+    "col": 15,
+    "eboot_vaddr": "0x100584",
+    "jp": "パ",
+    "zh": "欣"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 2,
+    "col": 1,
+    "eboot_vaddr": "0x100588",
+    "jp": "イ",
+    "zh": "露"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 2,
+    "col": 2,
+    "eboot_vaddr": "0x10058A",
+    "jp": "キ",
+    "zh": "娜"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 2,
+    "col": 3,
+    "eboot_vaddr": "0x10058C",
+    "jp": "シ",
+    "zh": "菲"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 2,
+    "col": 4,
+    "eboot_vaddr": "0x10058E",
+    "jp": "チ",
+    "zh": "芙"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 2,
+    "col": 5,
+    "eboot_vaddr": "0x100590",
+    "jp": "ニ",
+    "zh": "蕾"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 2,
+    "col": 6,
+    "eboot_vaddr": "0x100592",
+    "jp": "ヒ",
+    "zh": "雅"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 2,
+    "col": 7,
+    "eboot_vaddr": "0x100594",
+    "jp": "ミ",
+    "zh": "琳"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 2,
+    "col": 8,
+    "eboot_vaddr": "0x100596",
+    "jp": "ユ",
+    "zh": "柔"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 2,
+    "col": 9,
+    "eboot_vaddr": "0x100598",
+    "jp": "リ",
+    "zh": "璃"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 2,
+    "col": 10,
+    "eboot_vaddr": "0x10059A",
+    "jp": "ヲ",
+    "zh": "羽"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 2,
+    "col": 11,
+    "eboot_vaddr": "0x10059C",
+    "jp": "ギ",
+    "zh": "音"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 2,
+    "col": 12,
+    "eboot_vaddr": "0x10059E",
+    "jp": "ジ",
+    "zh": "彩"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 2,
+    "col": 13,
+    "eboot_vaddr": "0x1005A0",
+    "jp": "ヂ",
+    "zh": "铃"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 2,
+    "col": 14,
+    "eboot_vaddr": "0x1005A2",
+    "jp": "ビ",
+    "zh": "美"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 2,
+    "col": 15,
+    "eboot_vaddr": "0x1005A4",
+    "jp": "ピ",
+    "zh": "优"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 3,
+    "col": 1,
+    "eboot_vaddr": "0x1005A8",
+    "jp": "ウ",
+    "zh": "莎"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 3,
+    "col": 2,
+    "eboot_vaddr": "0x1005AA",
+    "jp": "ク",
+    "zh": "薇"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 3,
+    "col": 3,
+    "eboot_vaddr": "0x1005AC",
+    "jp": "ス",
+    "zh": "伊"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 3,
+    "col": 4,
+    "eboot_vaddr": "0x1005AE",
+    "jp": "ツ",
+    "zh": "贝"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 3,
+    "col": 5,
+    "eboot_vaddr": "0x1005B0",
+    "jp": "ヌ",
+    "zh": "玛"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 3,
+    "col": 6,
+    "eboot_vaddr": "0x1005B2",
+    "jp": "フ",
+    "zh": "凯"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 3,
+    "col": 7,
+    "eboot_vaddr": "0x1005B4",
+    "jp": "ム",
+    "zh": "妮"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 3,
+    "col": 8,
+    "eboot_vaddr": "0x1005B6",
+    "jp": "ヨ",
+    "zh": "灵"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 3,
+    "col": 9,
+    "eboot_vaddr": "0x1005B8",
+    "jp": "ル",
+    "zh": "晓"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 3,
+    "col": 10,
+    "eboot_vaddr": "0x1005BA",
+    "jp": "ン",
+    "zh": "晨"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 3,
+    "col": 11,
+    "eboot_vaddr": "0x1005BC",
+    "jp": "グ",
+    "zh": "曦"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 3,
+    "col": 12,
+    "eboot_vaddr": "0x1005BE",
+    "jp": "ズ",
+    "zh": "诗"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 3,
+    "col": 13,
+    "eboot_vaddr": "0x1005C0",
+    "jp": "ヅ",
+    "zh": "韵"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 3,
+    "col": 14,
+    "eboot_vaddr": "0x1005C2",
+    "jp": "ブ",
+    "zh": "影"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 3,
+    "col": 15,
+    "eboot_vaddr": "0x1005C4",
+    "jp": "プ",
+    "zh": "心"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 4,
+    "col": 1,
+    "eboot_vaddr": "0x1005C8",
+    "jp": "エ",
+    "zh": "蒂"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 4,
+    "col": 2,
+    "eboot_vaddr": "0x1005CA",
+    "jp": "ケ",
+    "zh": "米"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 4,
+    "col": 3,
+    "eboot_vaddr": "0x1005CC",
+    "jp": "セ",
+    "zh": "琪"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 4,
+    "col": 4,
+    "eboot_vaddr": "0x1005CE",
+    "jp": "テ",
+    "zh": "娅"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 4,
+    "col": 5,
+    "eboot_vaddr": "0x1005D0",
+    "jp": "ネ",
+    "zh": "莲"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 4,
+    "col": 6,
+    "eboot_vaddr": "0x1005D2",
+    "jp": "ヘ",
+    "zh": "希"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 4,
+    "col": 7,
+    "eboot_vaddr": "0x1005D4",
+    "jp": "メ",
+    "zh": "洁"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 4,
+    "col": 9,
+    "eboot_vaddr": "0x1005D8",
+    "jp": "レ",
+    "zh": "语"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 4,
+    "col": 11,
+    "eboot_vaddr": "0x1005DC",
+    "jp": "ゲ",
+    "zh": "蝶"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 4,
+    "col": 12,
+    "eboot_vaddr": "0x1005DE",
+    "jp": "ゼ",
+    "zh": "华"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 4,
+    "col": 13,
+    "eboot_vaddr": "0x1005E0",
+    "jp": "デ",
+    "zh": "晶"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 4,
+    "col": 14,
+    "eboot_vaddr": "0x1005E2",
+    "jp": "ベ",
+    "zh": "霞"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 4,
+    "col": 15,
+    "eboot_vaddr": "0x1005E4",
+    "jp": "ペ",
+    "zh": "宁"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 5,
+    "col": 1,
+    "eboot_vaddr": "0x1005E8",
+    "jp": "オ",
+    "zh": "黛"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 5,
+    "col": 2,
+    "eboot_vaddr": "0x1005EA",
+    "jp": "コ",
+    "zh": "茜"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 5,
+    "col": 3,
+    "eboot_vaddr": "0x1005EC",
+    "jp": "ソ",
+    "zh": "翠"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 5,
+    "col": 4,
+    "eboot_vaddr": "0x1005EE",
+    "jp": "ト",
+    "zh": "索"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 5,
+    "col": 5,
+    "eboot_vaddr": "0x1005F0",
+    "jp": "ノ",
+    "zh": "尤"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 5,
+    "col": 6,
+    "eboot_vaddr": "0x1005F2",
+    "jp": "ホ",
+    "zh": "瑟"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 5,
+    "col": 7,
+    "eboot_vaddr": "0x1005F4",
+    "jp": "モ",
+    "zh": "琉"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 5,
+    "col": 9,
+    "eboot_vaddr": "0x1005F8",
+    "jp": "ロ",
+    "zh": "妍"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 5,
+    "col": 10,
+    "eboot_vaddr": "0x1005FA",
+    "jp": "ヴ",
+    "zh": "婉"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 5,
+    "col": 11,
+    "eboot_vaddr": "0x1005FC",
+    "jp": "ゴ",
+    "zh": "莹"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 5,
+    "col": 12,
+    "eboot_vaddr": "0x1005FE",
+    "jp": "ゾ",
+    "zh": "恬"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 5,
+    "col": 13,
+    "eboot_vaddr": "0x100600",
+    "jp": "ド",
+    "zh": "汐"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 5,
+    "col": 14,
+    "eboot_vaddr": "0x100602",
+    "jp": "ボ",
+    "zh": "涵"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 5,
+    "col": 15,
+    "eboot_vaddr": "0x100604",
+    "jp": "ポ",
+    "zh": "静"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 6,
+    "col": 1,
+    "eboot_vaddr": "0x100608",
+    "jp": "ァ",
+    "zh": "花"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 6,
+    "col": 2,
+    "eboot_vaddr": "0x10060A",
+    "jp": "ィ",
+    "zh": "雨"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 6,
+    "col": 3,
+    "eboot_vaddr": "0x10060C",
+    "jp": "ゥ",
+    "zh": "冰"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 6,
+    "col": 4,
+    "eboot_vaddr": "0x10060E",
+    "jp": "ェ",
+    "zh": "紫"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 6,
+    "col": 5,
+    "eboot_vaddr": "0x100610",
+    "jp": "ォ",
+    "zh": "小"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 6,
+    "col": 6,
+    "eboot_vaddr": "0x100612",
+    "jp": "ッ",
+    "zh": "可"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 6,
+    "col": 7,
+    "eboot_vaddr": "0x100614",
+    "jp": "ャ",
+    "zh": "舞"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 6,
+    "col": 8,
+    "eboot_vaddr": "0x100616",
+    "jp": "ュ",
+    "zh": "惠"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 6,
+    "col": 9,
+    "eboot_vaddr": "0x100618",
+    "jp": "ョ",
+    "zh": "儿"
+  },
+  {
+    "page": 2,
+    "image": "ENTRY2B.png",
+    "row": 6,
+    "col": 11,
+    "eboot_vaddr": "0x10061C",
+    "jp": "ー",
+    "zh": "子"
+  }
+]

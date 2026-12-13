@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+tmp/
+*.iso
+*.ISO
+*.pgf
+*.PGF
+*.sfd
+*.SFD
+*.spd
+*.SPD
+*.mp4
+*.ppst
+*.log
